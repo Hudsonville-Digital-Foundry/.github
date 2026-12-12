@@ -7,9 +7,8 @@ Thanks for helping with a Hudsonville Digital Foundry project. Each project's RE
 Issues are turned off on our repositories. Send a pull request instead, written by you or your agent:
 
 - **A bug:** a failing test that shows it is the best report, with the fix if you have one. Say what you did, what you expected, and what happened, plus the version and how you run it.
-- **An idea:** a small change, or a draft pull request that says what you were trying to get done. Our projects stay small on purpose, so the reason matters more than the design.
-
-For anything large, open a draft pull request early with a short description, so we can talk before you build all of it.
+- **A small idea:** a pull request that makes the change and says what you were trying to get done.
+- **A large idea:** start a discussion on the project first, so we can talk it through before anyone writes it. Our projects stay small on purpose, so the reason matters more than the design.
 
 ## Pull requests
 

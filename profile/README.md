@@ -20,6 +20,7 @@ We write most of our code with AI coding agents, mostly Claude Code. A person de
 
 ### Get in touch
 
-- Bugs and ideas: open a pull request on the project, written by you or your agent. Issues are turned off; a failing test makes a great bug report.
+- Bugs and small changes: open a pull request on the project, written by you or your agent. A failing test makes a great bug report.
+- Bigger ideas: start a discussion on the project first, so we can talk it through before anyone writes it. Issues are turned off.
 - Security problems: report them privately from the project's **Security** tab ([how](https://github.com/Hudsonville-Digital-Foundry/.github/blob/main/SECURITY.md)).
 - Everything else: [hudsonvilledigital.com](https://hudsonvilledigital.com) or hello@hudsonvilledigital.com.
